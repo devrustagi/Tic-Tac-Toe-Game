@@ -1,2 +1,2 @@
 # Tic-Tac-Toe-Game
-Made by using HTML , CSS OR  JS 
+HTML , CSS OR  JS 
