@@ -1,2 +1,2 @@
 # Tic-Tac-Toe-Game
-HTML , CSS OR  JS 
+A classic Tic-Tac-Toe game built with HTML, CSS, and JavaScript.
